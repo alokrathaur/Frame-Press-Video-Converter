@@ -1,0 +1,11 @@
+# macOS Finder metadata
+.DS_Store
+
+# Swift Package Manager build artifacts & workspace state
+.build/
+.swiftpm/
+
+# Xcode user-specific & derived files
+DerivedData/
+xcuserdata/
+*.xcuserstate
